@@ -20,6 +20,12 @@ Website: https://higherstudyinfo.com (home, `/deadlines/`, `/search/`, `/about/`
 
 Rebuild a preview page: `python3 tools/build_preview.py <continent>/<country> <out.html> [YYYY-MM-DD]`. A new country also needs an entry in `COUNTRIES` in `tools/build_preview.py`.
 
+## Fully funded only (rule since 2026-12-13)
+
+- Keep ONLY rows with `funding_type = full`. Add a new row only when the official source states full funding; remove any row whose funding is not full.
+- When a row that had its own page (`/scholarship/<slug>/`) is removed for any reason, first get its slug from `page_slugs()` in `tools/build_preview.py`, then append two lines to the `mod_alias` block at the end of `tools/static/.htaccess`:
+  `RedirectMatch 301 ^/scholarship/<slug>(/.*)?$ https://higherstudyinfo.com/<section>/<country>/` and the same for `/en/scholarship/<slug>` → `/en/<section>/<country>/`.
+
 ## Guide figure checks
 
 The weekly update re-checks about four guide figures against their official sources and records them here (date — what was checked — result).
