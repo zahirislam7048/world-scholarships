@@ -1,14 +1,456 @@
 [
-  {"date": "2026-11-22",
-   "summary": "ব্রুনেইয়ে UBD-র PhD স্কলারশিপ যোগ; মেয়াদ পেরোনো ৩টি স্কলারশিপ বাদ; Commonwealth Professional Fellowships (পরের রাউন্ড); সেমেলওয়াইস বিশ্ববিদ্যালয়ের (হাঙ্গেরি) ৪ জন ফার্মেসি প্রফেসর; জাপানের ভিসায় টাকার প্রমাণের তথ্য যোগ।",
-   "removed": [{"name": "DAAD Study Scholarships – Master Studies for All Academic Disciplines", "country": "Germany", "reason": "শেষ তারিখ (১৬ নভেম্বর ২০২৬) পেরিয়ে গেছে"}, {"name": "Padua International Excellence Scholarship", "country": "Italy", "reason": "শেষ তারিখ (১৫ নভেম্বর ২০২৬) পেরিয়ে গেছে"}, {"name": "International Scholars Program (UBC)", "country": "Canada", "reason": "শেষ তারিখ (১৫ নভেম্বর ২০২৬) পেরিয়ে গেছে"}]},
-  {"date": "2026-11-15",
-   "summary": "ইসরায়েল (হিব্রু ইউনিভার্সিটি কৃষি MSc) ও তাইওয়ানে (NTU) নতুন স্কলারশিপ; ICTP-র ২টি ট্রেনিং/সামার স্কুল; NTU সিভিল ইঞ্জিনিয়ারিংয়ের ৫ জন প্রফেসর; যুক্তরাজ্যের ভিসায় দেখানোর টাকার অঙ্ক হালনাগাদ।",
-   "removed": [{"name": "Azrieli International Postdoctoral Fellowship 2027–28", "country": "Israel", "reason": "শেষ তারিখ (১১ নভেম্বর ২০২৬) পেরিয়ে গেছে"}]},
-  {"date": "2026-11-08",
-   "summary": "ডেনমার্কে ২টি নতুন স্কলারশিপ; ৩টির শেষ তারিখ যোগ; UGC PhD ফেলোশিপের অঙ্ক হালনাগাদ; NUS-এর ৭ জন প্রফেসর।",
-   "removed": [{"name": "Lester B. Pearson International Scholarship", "country": "Canada", "reason": "শেষ তারিখ (৬ নভেম্বর ২০২৬) পেরিয়ে গেছে"}]},
-  {"date": "2026-11-05",
-   "summary": "ইউরোপ, এশিয়া আর ওশেনিয়ার ১৪টি দেশে নতুন স্কলারশিপ; ৯টি সরকারি স্কলারশিপ পরের রাউন্ডের অপেক্ষার তালিকায়; প্রফেসর সার্চ ১৬টি দেশে।",
-   "removed": []}
+ {
+  "date": "2026-12-13",
+  "summary": "শুধু ফুল-ফান্ডেড স্কলারশিপ রাখা হয়েছে; আংশিক, টিউশন, স্টাইপেন্ড ও অজানা ফান্ডিংয়ের ৮০টি বাদ, পুরনো পাতা দেশের পাতায় 301 রিডাইরেক্ট।",
+  "removed": [
+   {
+    "name": "Foreign government scholarship nominations (China/OIC, Brunei, Japan MEXT, Hungary Stipendium Hungaricum, Azerbaijan, Egypt/Al-Azhar, Saudi Arabia, ICCR India)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "UGC Post-Doctoral Fellowship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "UGC PhD Fellowship / MPhil Fellowship / Merit Scholarship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "ICT research fellowships & scholarships",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Prime Minister's Fellowship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Stipend (Class 6–12) and admission assistance",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (partial)"
+   },
+   {
+    "name": "Admission test merit waiver",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Need-based / merit / freedom-fighter / sibling waivers",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Graduate admission & NSU-alumni waiver",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "BRAC Scholarship (need-based)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit / admission test / freedom-fighter / employee waivers",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit / need / freedom-fighter / sibling / female waivers",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Dr. Anwarul Abedin Scholarship (female UG)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "General need-based waiver; freedom-fighter, sibling, alumni, employee waivers",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit scholarship (SSC/HSC results; admission test)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Sibling/spouse, freedom-fighter, international, Medha Lalon need-cum-merit",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Scholarship & waiver policy (results-based, diploma, ethnic, disability, freedom-fighter)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit (SSC/HSC) waiver, need-based waiver, quota waivers, Talent Hunt",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Undergraduate waivers & scholarships",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit, named & Founder Dr. Miyan Scholarships",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Trust-fund scholarships (e.g., Nurun Nahar Memorial, Akij-Monwara, Finance Dept fund)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "University merit scholarship, stipend, Dean's List; PG fellowships",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Board scholarship; PMEAT PhD fellowship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Talentpool & general scholarships; merit scholarships; Alumni Forum fund",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Merit / general / special scholarship; HEAT Masters stipend",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Nazrul & Fatema Scholarship; Technical Scholarship (MoE)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "National Science & Technology (NST) Fellowship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Pakistan Technical Assistance Program (PTAP) – D-8 International University scholarship",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Al-Azhar Al-Sharif institutes (Egypt) scholarship 2026-2027",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "MHPSS Master's tuition waiver",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "HEAT sub-project fellowship / scholarship / RA (Economics Discipline)",
+    "country": "bangladesh",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Study in India (SII) Scholarship / fee waiver",
+    "country": "india",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Suborno Jayanti Scholarship (ICCR, for Bangladeshi nationals)",
+    "country": "india",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "SIGS scholarships for international students",
+    "country": "china",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "JASSO Honors Scholarship for Privately Financed International Students",
+    "country": "japan",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Research scholarships incl. SINGA (graduate by research)",
+    "country": "singapore",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "NTU Research Scholarship (PhD, August 2027 intake)",
+    "country": "singapore",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Hong Kong PhD Fellowship Scheme 2027/28",
+    "country": "hong-kong",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "HKU Presidential PhD Scholar Programme 2027/28",
+    "country": "hong-kong",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "NTU Scholarships for International Degree Students (new students, 2027 September entry)",
+    "country": "taiwan",
+    "reason": "ফুল-ফান্ডেড নয় (partial)"
+   },
+   {
+    "name": "Thai International Postgraduate Programme (TIPP) 2027",
+    "country": "thailand",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Khalifa University graduate scholarship (PhD, Fall 2027)",
+    "country": "uae",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "HBKU graduate scholarships / tuition waivers",
+    "country": "qatar",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Qatar University Graduate Assistantship",
+    "country": "qatar",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Graduate Study Excellence Scholarship",
+    "country": "kuwait",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Tuition subsidy for international students",
+    "country": "bahrain",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Merit-Based International Scholarships",
+    "country": "italy",
+    "reason": "ফুল-ফান্ডেড নয় (partial)"
+   },
+   {
+    "name": "ISU Bocconi Scholarship (need-based) – international early session",
+    "country": "italy",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "country": "germany",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "GREAT Scholarships Bangladesh",
+    "country": "united-kingdom",
+    "reason": "ফুল-ফান্ডেড নয় (partial)"
+   },
+   {
+    "name": "Gates Cambridge Scholarship 2027/28",
+    "country": "united-kingdom",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "France Excellence Eiffel Scholarship",
+    "country": "france",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "International Master's Scholarships Program (Université Paris-Saclay)",
+    "country": "france",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Lund University Global Scholarship",
+    "country": "sweden",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Swiss Government Excellence Scholarships (research / PhD)",
+    "country": "switzerland",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "NL Scholarship (formerly Holland Scholarship)",
+    "country": "netherlands",
+    "reason": "ফুল-ফান্ডেড নয় (partial)"
+   },
+   {
+    "name": "Aalto University Excellence Scholarship",
+    "country": "finland",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Tuition fee waiver for international master's programmes",
+    "country": "finland",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Ernst Mach Grant – worldwide",
+    "country": "austria",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Ernst Mach Grant – Universities of Applied Sciences",
+    "country": "austria",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Danish Government Scholarship (non-EU/EEA students)",
+    "country": "denmark",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "DTU tuition fee waiver for non-EU/EEA MSc students",
+    "country": "denmark",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Aarhus University scholarships for non-EU/EEA master's applicants",
+    "country": "denmark",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "A. Wilhelmsen Foundation scholarship (MSc Marine Technology)",
+    "country": "norway",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Latvian state scholarships for foreign students",
+    "country": "latvia",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "National Scholarship Programme of the Slovak Republic – stays in 2027/28",
+    "country": "slovakia",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "UCD Global Excellence Scholarship 2027/28",
+    "country": "ireland",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Need-based financial aid for international students (need-blind)",
+    "country": "usa",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Fulbright Foreign Student Program — Bangladesh",
+    "country": "usa",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+    "country": "canada",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "PEC-PG master's and doctoral scholarships (Chamada CNPq 16/2026)",
+    "country": "brazil",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Beca Colombia para Extranjeros 2026-2 (specialisation / master's)",
+    "country": "colombia",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Research Training Program (RTP) Stipend Scholarship – International",
+    "country": "australia",
+    "reason": "ফুল-ফান্ডেড নয় (stipend)"
+   },
+   {
+    "name": "Research Training Program (RTP) Stipend – International Round 1",
+    "country": "australia",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Wellington Doctoral Scholarship",
+    "country": "new-zealand",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "Mauritius-Africa Scholarship Scheme (MASS) 2027",
+    "country": "mauritius",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "International Excellence Scholarship (Master's)",
+    "country": "nigeria",
+    "reason": "ফুল-ফান্ডেড নয় (tuition)"
+   },
+   {
+    "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) 2027",
+    "country": "organisations",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "ADB–Japan Scholarship Program (ADB-JSP)",
+    "country": "organisations",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   },
+   {
+    "name": "IsDB Scholarship Programs 2027–2028",
+    "country": "organisations",
+    "reason": "ফুল-ফান্ডেড নয় (unknown)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "summary": "ব্রুনেইয়ে UBD-র PhD স্কলারশিপ যোগ; মেয়াদ পেরোনো ৩টি স্কলারশিপ বাদ; Commonwealth Professional Fellowships (পরের রাউন্ড); সেমেলওয়াইস বিশ্ববিদ্যালয়ের (হাঙ্গেরি) ৪ জন ফার্মেসি প্রফেসর; জাপানের ভিসায় টাকার প্রমাণের তথ্য যোগ।",
+  "removed": [
+   {
+    "name": "DAAD Study Scholarships – Master Studies for All Academic Disciplines",
+    "country": "Germany",
+    "reason": "শেষ তারিখ (১৬ নভেম্বর ২০২৬) পেরিয়ে গেছে"
+   },
+   {
+    "name": "Padua International Excellence Scholarship",
+    "country": "Italy",
+    "reason": "শেষ তারিখ (১৫ নভেম্বর ২০২৬) পেরিয়ে গেছে"
+   },
+   {
+    "name": "International Scholars Program (UBC)",
+    "country": "Canada",
+    "reason": "শেষ তারিখ (১৫ নভেম্বর ২০২৬) পেরিয়ে গেছে"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "summary": "ইসরায়েল (হিব্রু ইউনিভার্সিটি কৃষি MSc) ও তাইওয়ানে (NTU) নতুন স্কলারশিপ; ICTP-র ২টি ট্রেনিং/সামার স্কুল; NTU সিভিল ইঞ্জিনিয়ারিংয়ের ৫ জন প্রফেসর; যুক্তরাজ্যের ভিসায় দেখানোর টাকার অঙ্ক হালনাগাদ।",
+  "removed": [
+   {
+    "name": "Azrieli International Postdoctoral Fellowship 2027–28",
+    "country": "Israel",
+    "reason": "শেষ তারিখ (১১ নভেম্বর ২০২৬) পেরিয়ে গেছে"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-08",
+  "summary": "ডেনমার্কে ২টি নতুন স্কলারশিপ; ৩টির শেষ তারিখ যোগ; UGC PhD ফেলোশিপের অঙ্ক হালনাগাদ; NUS-এর ৭ জন প্রফেসর।",
+  "removed": [
+   {
+    "name": "Lester B. Pearson International Scholarship",
+    "country": "Canada",
+    "reason": "শেষ তারিখ (৬ নভেম্বর ২০২৬) পেরিয়ে গেছে"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "summary": "ইউরোপ, এশিয়া আর ওশেনিয়ার ১৪টি দেশে নতুন স্কলারশিপ; ৯টি সরকারি স্কলারশিপ পরের রাউন্ডের অপেক্ষার তালিকায়; প্রফেসর সার্চ ১৬টি দেশে।",
+  "removed": []
+ }
 ]
