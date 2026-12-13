@@ -156,7 +156,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </div>
 <section class="grid" id="grid"></section>
 <section class="rel">
-<h2>কলম্বিয়ার স্কলারশিপ — সব স্কলারশিপের পেজ</h2><ul><li><a href="/scholarship/beca-colombia-para-extranjeros-2026-2-specialisation-master-s-colombia/">Beca Colombia para Extranjeros 2026-2 (specialisation / master&#x27;s)</a></li></ul>
+
 
 <h2>Colombia-এ আবেদনের প্রস্তুতি</h2><ul class="tags"><li><a href="/guides/sop/">SOP লেখা</a></li><li><a href="/guides/cv/">একাডেমিক CV</a></li><li><a href="/guides/lor/">রেকমেন্ডেশন লেটার (LOR)</a></li><li><a href="/guides/interview/">ইন্টারভিউর প্রস্তুতি</a></li><li><a href="/guides/english-tests/">IELTS / TOEFL / Duolingo</a></li><li><a href="/guides/other-tests/">GRE / GMAT / ভাষার পরীক্ষা</a></li><li><a href="/guides/documents/">কাগজপত্র ও সত্যায়ন</a></li><li><a href="/tools/cgpa/">CGPA রূপান্তর</a></li><li><a href="/tools/eligibility/">যোগ্যতা যাচাই</a></li></ul>
 <h2>লাতিন আমেরিকার অন্য দেশের স্কলারশিপ</h2><ul class="tags"><li><a href="/latin-america/brazil/">ব্রাজিলের স্কলারশিপ</a></li></ul>
@@ -166,8 +166,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 const TODAY = (d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"))(new Date());
 // Scholarships whose deadline has passed since the last data check are hidden.
 const FUNDS = {full:"ফুল ফান্ডেড",tuition:"টিউশন মওকুফ",stipend:"ভাতা / অনুদান",partial:"আংশিক"};
-const DATA = ([{"country": "Colombia", "provider": "ICETEX", "provider_type": "government", "scholarship_name": "Beca Colombia para Extranjeros 2026-2 (specialisation / master's)", "level": "PG", "coverage_amount": "Monthly allowance of two minimum wages (in-person study) + other items; up to 70 scholarships, max 5 per country", "eligibility": "Age 18–50; non-Colombian, not resident in Colombia in previous 6 months; final admission to a Colombian postgraduate; undergrad average ≥4.0/5.0", "english_requirement": "Spanish B1 or the level set by the university (non-Spanish speakers); Spanish course possible; documents in Spanish", "english_source": "https://web.icetex.gov.co/documents/20122/4110366/bases-ingles-beca-colombia-2026-2.pdf", "session_year": "Studies start first semester 2027", "deadline": "", "source_url": "https://web.icetex.gov.co/documents/20122/4110366/bases-beca-colombia-2026-2.pdf", "source_domain": "web.icetex.gov.co", "collected_on": "2026-11-04", "verification_status": "search-snippet", "notes": "Application deadline not found in source snippet", "apply_url": "https://web.icetex.gov.co/documents/20122/4110366/bases-beca-colombia-2026-2.pdf", "funding_type": "stipend", "fields": "All subjects", "page": "/scholarship/beca-colombia-para-extranjeros-2026-2-specialisation-master-s-colombia/"}]).filter(d => !d.deadline || d.deadline >= TODAY);
-const UPDATED = "2026-11-22";
+const DATA = ([]).filter(d => !d.deadline || d.deadline >= TODAY);
+const UPDATED = "2026-12-13";
 const ALL_TYPES = {government:"সরকারি",eu:"EU / Erasmus",consortium:"Erasmus Mundus প্রোগ্রাম",public:"পাবলিক",private:"প্রাইভেট",international:"আন্তর্জাতিক"};
 const TYPES = Object.fromEntries(Object.entries(ALL_TYPES).filter(([k])=>DATA.some(d=>d.provider_type===k)));
 const bn = n => String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);

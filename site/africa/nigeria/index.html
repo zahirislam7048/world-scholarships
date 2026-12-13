@@ -156,7 +156,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </div>
 <section class="grid" id="grid"></section>
 <section class="rel">
-<h2>নাইজেরিয়ার স্কলারশিপ — সব স্কলারশিপের পেজ</h2><ul><li><a href="/scholarship/international-excellence-scholarship-master-s-nigeria/">International Excellence Scholarship (Master&#x27;s)</a></li></ul>
+
 
 <h2>Nigeria-এ আবেদনের প্রস্তুতি</h2><ul class="tags"><li><a href="/guides/sop/">SOP লেখা</a></li><li><a href="/guides/cv/">একাডেমিক CV</a></li><li><a href="/guides/lor/">রেকমেন্ডেশন লেটার (LOR)</a></li><li><a href="/guides/interview/">ইন্টারভিউর প্রস্তুতি</a></li><li><a href="/guides/english-tests/">IELTS / TOEFL / Duolingo</a></li><li><a href="/guides/other-tests/">GRE / GMAT / ভাষার পরীক্ষা</a></li><li><a href="/guides/documents/">কাগজপত্র ও সত্যায়ন</a></li><li><a href="/tools/cgpa/">CGPA রূপান্তর</a></li><li><a href="/tools/eligibility/">যোগ্যতা যাচাই</a></li></ul>
 <h2>আফ্রিকার অন্য দেশের স্কলারশিপ</h2><ul class="tags"><li><a href="/africa/mauritius/">মরিশাসের স্কলারশিপ</a></li></ul>
@@ -166,8 +166,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 const TODAY = (d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"))(new Date());
 // Scholarships whose deadline has passed since the last data check are hidden.
 const FUNDS = {full:"ফুল ফান্ডেড",tuition:"টিউশন মওকুফ",stipend:"ভাতা / অনুদান",partial:"আংশিক"};
-const DATA = ([{"country": "Nigeria", "provider": "Covenant University", "provider_type": "private", "scholarship_name": "International Excellence Scholarship (Master's)", "level": "PG", "coverage_amount": "Tiered tuition waiver; 100% for a First Class degree", "eligibility": "Non-Nigerian master's applicants", "english_requirement": "Not stated in source snippet", "english_source": "", "session_year": "ongoing", "deadline": "", "source_url": "https://www.covenantuniversity.edu.ng/information/more/scholarship-at-cu", "source_domain": "covenantuniversity.edu.ng", "collected_on": "2026-11-04", "verification_status": "search-snippet", "notes": "2026/27 Alpha Semester admission closed; watch for the 2027/28 intake", "apply_url": "https://spsadm.covenantuniversity.edu.ng/", "funding_type": "tuition", "fields": "All subjects", "page": "/scholarship/international-excellence-scholarship-master-s-nigeria/"}]).filter(d => !d.deadline || d.deadline >= TODAY);
-const UPDATED = "2026-11-22";
+const DATA = ([]).filter(d => !d.deadline || d.deadline >= TODAY);
+const UPDATED = "2026-12-13";
 const ALL_TYPES = {government:"সরকারি",eu:"EU / Erasmus",consortium:"Erasmus Mundus প্রোগ্রাম",public:"পাবলিক",private:"প্রাইভেট",international:"আন্তর্জাতিক"};
 const TYPES = Object.fromEntries(Object.entries(ALL_TYPES).filter(([k])=>DATA.some(d=>d.provider_type===k)));
 const bn = n => String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
