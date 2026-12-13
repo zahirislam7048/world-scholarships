@@ -9,7 +9,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:scholarship-chinese-government-scholarship-type-b-tsinghua-graduate-pro
  grams-china-20261215@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:শেষ তারিখ: Chinese Government Scholarship (Type B) 
@@ -36,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scholarship-mbzuai-full-scholarship-msc-phd-in-ai-uae-20261215@higherst
  udyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:শেষ তারিখ: MBZUAI full scholarship (MSc / PhD in AI
@@ -61,90 +61,9 @@ DESCRIPTION:কাল শেষ তারিখ — MBZUAI full scholarship
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-merit-based-international-scholarships-italy-20261215@highe
- rstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:শেষ তারিখ: Merit-Based International Scholarships (
- Italy)
-URL:https://higherstudyinfo.com/scholarship/merit-based-international-schol
- arships-italy/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/m
- erit-based-international-scholarships-italy/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Merit-Based International Schola
- rships
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Merit-Based Internation
- al Scholarships
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-research-training-program-rtp-stipend-scholarship-internati
- onal-australia-20261218@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:শেষ তারিখ: Research Training Program (RTP) Stipend 
- Scholarship – International (Australia)
-URL:https://higherstudyinfo.com/scholarship/research-training-program-rtp-s
- tipend-scholarship-international-australia/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/r
- esearch-training-program-rtp-stipend-scholarship-international-australia/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Research Training Program (RTP) 
- Stipend Scholarship – International
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Research Training Progr
- am (RTP) Stipend Scholarship – International
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-sigs-scholarships-for-international-students-china-20261231
- @higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:শেষ তারিখ: SIGS scholarships for international stud
- ents (China)
-URL:https://higherstudyinfo.com/scholarship/sigs-scholarships-for-internati
- onal-students-china/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/s
- igs-scholarships-for-international-students-china/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — SIGS scholarships for internatio
- nal students
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — SIGS scholarships for i
- nternational students
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-kaust-ms-phd-fellowship-saudi-arabia-20270103@higherstudyin
  fo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:শেষ তারিখ: KAUST MS / PhD fellowship (Saudi Arabia)
@@ -169,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scholarship-erasmus-mundus-master-in-international-law-of-security-peac
  e-sustainable-development-erasm-20270104@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:শেষ তারিখ: Erasmus Mundus Master in International L
@@ -195,36 +114,9 @@ DESCRIPTION:কাল শেষ তারিখ — Erasmus Mundus Master i
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-aalto-university-excellence-scholarship-finland-20270105@hi
- gherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:শেষ তারিখ: Aalto University Excellence Scholarship 
- (Finland)
-URL:https://higherstudyinfo.com/scholarship/aalto-university-excellence-sch
- olarship-finland/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/a
- alto-university-excellence-scholarship-finland/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Aalto University Excellence Scho
- larship
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Aalto University Excell
- ence Scholarship
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-need-based-financial-aid-for-international-students-need-bl
  ind-usa-20270105@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:শেষ তারিখ: Need-based financial aid for internation
@@ -249,36 +141,9 @@ DESCRIPTION:কাল শেষ তারিখ — Need-based financial ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-france-excellence-eiffel-scholarship-france-20270106@higher
- studyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:শেষ তারিখ: France Excellence Eiffel Scholarship (Fr
- ance)
-URL:https://higherstudyinfo.com/scholarship/france-excellence-eiffel-schola
- rship-france/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/f
- rance-excellence-eiffel-scholarship-france/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — France Excellence Eiffel Scholar
- ship
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — France Excellence Eiffe
- l Scholarship
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-kaist-scholarship-kaist-global-presidential-scholarship-int
  ernational-graduate-south-korea-20270114@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:শেষ তারিখ: KAIST Scholarship / KAIST Global Preside
@@ -304,117 +169,9 @@ DESCRIPTION:কাল শেষ তারিখ — KAIST Scholarship / KAI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-research-scholarships-incl-singa-graduate-by-research-singa
- pore-20270115@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:শেষ তারিখ: Research scholarships incl. SINGA (gradu
- ate by research) (Singapore)
-URL:https://higherstudyinfo.com/scholarship/research-scholarships-incl-sing
- a-graduate-by-research-singapore/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/r
- esearch-scholarships-incl-singa-graduate-by-research-singapore/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Research scholarships incl. SING
- A (graduate by research)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Research scholarships i
- ncl. SINGA (graduate by research)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-danish-government-scholarship-non-eu-eea-students-denmark-2
- 0270115@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:শেষ তারিখ: Danish Government Scholarship (non-EU/EE
- A students) (Denmark)
-URL:https://higherstudyinfo.com/scholarship/danish-government-scholarship-n
- on-eu-eea-students-denmark/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/d
- anish-government-scholarship-non-eu-eea-students-denmark/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Danish Government Scholarship (n
- on-EU/EEA students)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Danish Government Schol
- arship (non-EU/EEA students)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-dtu-tuition-fee-waiver-for-non-eu-eea-msc-students-denmark-
- 20270115@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:শেষ তারিখ: DTU tuition fee waiver for non-EU/EEA MS
- c students (Denmark)
-URL:https://higherstudyinfo.com/scholarship/dtu-tuition-fee-waiver-for-non-
- eu-eea-msc-students-denmark/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/d
- tu-tuition-fee-waiver-for-non-eu-eea-msc-students-denmark/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — DTU tuition fee waiver for non-E
- U/EEA MSc students
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — DTU tuition fee waiver 
- for non-EU/EEA MSc students
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-aarhus-university-scholarships-for-non-eu-eea-master-s-appl
- icants-denmark-20270115@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:শেষ তারিখ: Aarhus University scholarships for non-E
- U/EEA master's applicants (Denmark)
-URL:https://higherstudyinfo.com/scholarship/aarhus-university-scholarships-
- for-non-eu-eea-master-s-applicants-denmark/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/a
- arhus-university-scholarships-for-non-eu-eea-master-s-applicants-denmark/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Aarhus University scholarships f
- or non-EU/EEA master's applicants
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Aarhus University schol
- arships for non-EU/EEA master's applicants
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-erasmus-mundus-master-euroculture-erasmus-mundus-20270115@h
  igherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:শেষ তারিখ: Erasmus Mundus Master Euroculture (Europ
@@ -439,36 +196,9 @@ DESCRIPTION:কাল শেষ তারিখ — Erasmus Mundus Master E
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-tuition-fee-waiver-for-international-master-s-programmes-fi
- nland-20270119@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:শেষ তারিখ: Tuition fee waiver for international mas
- ter's programmes (Finland)
-URL:https://higherstudyinfo.com/scholarship/tuition-fee-waiver-for-internat
- ional-master-s-programmes-finland/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/t
- uition-fee-waiver-for-international-master-s-programmes-finland/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Tuition fee waiver for internati
- onal master's programmes
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Tuition fee waiver for 
- international master's programmes
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-i-mesc-erasmus-mundus-joint-master-class-23-erasmus-mundus-
  20270126@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:শেষ তারিখ: i-MESC Erasmus Mundus Joint Master (Clas
@@ -493,118 +223,9 @@ DESCRIPTION:কাল শেষ তারিখ — i-MESC Erasmus Mundus J
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-ntu-scholarships-for-international-degree-students-new-stud
- ents-2027-september-entry-taiwa-20270128@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:শেষ তারিখ: NTU Scholarships for International Degre
- e Students (new students\, 2027 September entry) (Taiwan)
-URL:https://higherstudyinfo.com/scholarship/ntu-scholarships-for-internatio
- nal-degree-students-new-students-2027-september-entry-taiwa/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/n
- tu-scholarships-for-international-degree-students-new-students-2027-septem
- ber-entry-taiwa/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — NTU Scholarships for Internation
- al Degree Students (new students\, 2027 September entry)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — NTU Scholarships for In
- ternational Degree Students (new students\, 2027 September entry)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-ntu-research-scholarship-phd-august-2027-intake-singapore-2
- 0270131@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:শেষ তারিখ: NTU Research Scholarship (PhD\, August 2
- 027 intake) (Singapore)
-URL:https://higherstudyinfo.com/scholarship/ntu-research-scholarship-phd-au
- gust-2027-intake-singapore/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/n
- tu-research-scholarship-phd-august-2027-intake-singapore/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — NTU Research Scholarship (PhD\, 
- August 2027 intake)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — NTU Research Scholarshi
- p (PhD\, August 2027 intake)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-khalifa-university-graduate-scholarship-phd-fall-2027-uae-2
- 0270201@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:শেষ তারিখ: Khalifa University graduate scholarship 
- (PhD\, Fall 2027) (United Arab Emirates)
-URL:https://higherstudyinfo.com/scholarship/khalifa-university-graduate-sch
- olarship-phd-fall-2027-uae/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/k
- halifa-university-graduate-scholarship-phd-fall-2027-uae/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Khalifa University graduate scho
- larship (PhD\, Fall 2027)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Khalifa University grad
- uate scholarship (PhD\, Fall 2027)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-hbku-graduate-scholarships-tuition-waivers-qatar-20270201@h
- igherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:শেষ তারিখ: HBKU graduate scholarships / tuition wai
- vers (Qatar)
-URL:https://higherstudyinfo.com/scholarship/hbku-graduate-scholarships-tuit
- ion-waivers-qatar/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/h
- bku-graduate-scholarships-tuition-waivers-qatar/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — HBKU graduate scholarships / tui
- tion waivers
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — HBKU graduate scholarsh
- ips / tuition waivers
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-icp-connect-master-of-science-in-food-technology-belgium-20
  270201@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:শেষ তারিখ: ICP Connect – Master of Science in Foo
@@ -629,36 +250,9 @@ DESCRIPTION:কাল শেষ তারিখ — ICP Connect – Master
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-ernst-mach-grant-universities-of-applied-sciences-austria-2
- 0270201@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:শেষ তারিখ: Ernst Mach Grant – Universities of App
- lied Sciences (Austria)
-URL:https://higherstudyinfo.com/scholarship/ernst-mach-grant-universities-o
- f-applied-sciences-austria/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/e
- rnst-mach-grant-universities-of-applied-sciences-austria/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Ernst Mach Grant – Universitie
- s of Applied Sciences
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Ernst Mach Grant – Un
- iversities of Applied Sciences
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-university-of-auckland-doctoral-scholarship-new-zealand-202
  70201@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:শেষ তারিখ: University of Auckland Doctoral Scholars
@@ -685,7 +279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scholarship-need-based-financial-aid-for-international-students-need-bl
  ind-usa-2-20270215@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:শেষ তারিখ: Need-based financial aid for internation
@@ -712,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scholarship-si-scholarship-for-global-professionals-sweden-20270224@hig
  herstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:শেষ তারিখ: SI Scholarship for Global Professionals 
@@ -737,37 +331,9 @@ DESCRIPTION:কাল শেষ তারিখ — SI Scholarship for Glob
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-joint-japan-world-bank-graduate-scholarship-program-jj-wbgs
- p-2027-organisations-20270226@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:শেষ তারিখ: Joint Japan/World Bank Graduate Scholars
- hip Program (JJ/WBGSP) 2027 (International organisations)
-URL:https://higherstudyinfo.com/scholarship/joint-japan-world-bank-graduate
- -scholarship-program-jj-wbgsp-2027-organisations/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/j
- oint-japan-world-bank-graduate-scholarship-program-jj-wbgsp-2027-organisat
- ions/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Joint Japan/World Bank Graduate 
- Scholarship Program (JJ/WBGSP) 2027
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Joint Japan/World Bank 
- Graduate Scholarship Program (JJ/WBGSP) 2027
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-icp-connect-scholarships-master-s-bachelor-s-in-flanders-be
  lgium-20270228@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:শেষ তারিখ: ICP Connect scholarships (master's / bac
@@ -792,89 +358,9 @@ DESCRIPTION:কাল শেষ তারিখ — ICP Connect scholarship
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scholarship-ucd-global-excellence-scholarship-2027-28-ireland-20270228@
- higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:শেষ তারিখ: UCD Global Excellence Scholarship 2027/2
- 8 (Ireland)
-URL:https://higherstudyinfo.com/scholarship/ucd-global-excellence-scholarsh
- ip-2027-28-ireland/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/u
- cd-global-excellence-scholarship-2027-28-ireland/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — UCD Global Excellence Scholarshi
- p 2027/28
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — UCD Global Excellence S
- cholarship 2027/28
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-research-training-program-rtp-stipend-international-round-1
- -australia-20270228@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:শেষ তারিখ: Research Training Program (RTP) Stipend 
- – International Round 1 (Australia)
-URL:https://higherstudyinfo.com/scholarship/research-training-program-rtp-s
- tipend-international-round-1-australia/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/r
- esearch-training-program-rtp-stipend-international-round-1-australia/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Research Training Program (RTP) 
- Stipend – International Round 1
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Research Training Progr
- am (RTP) Stipend – International Round 1
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-wellington-doctoral-scholarship-new-zealand-20270301@higher
- studyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:শেষ তারিখ: Wellington Doctoral Scholarship (New Zea
- land)
-URL:https://higherstudyinfo.com/scholarship/wellington-doctoral-scholarship
- -new-zealand/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/w
- ellington-doctoral-scholarship-new-zealand/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Wellington Doctoral Scholarship
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Wellington Doctoral Sch
- olarship
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-taiwanicdf-international-higher-education-scholarship-taiwa
  n-20270315@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:শেষ তারিখ: TaiwanICDF International Higher Educatio
@@ -901,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scholarship-international-msc-scholarships-202728-msc-in-nutritional-sc
  iences-msc-in-animal-sciences-i-20270331@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:শেষ তারিখ: International MSc scholarships 2027–28
@@ -924,61 +410,6 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:কাল শেষ তারিখ — International MSc schol
  arships 2027–28 (MSc in Nutritional Sciences / MSc in Animal Sciences)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-latvian-state-scholarships-for-foreign-students-latvia-2027
- 0401@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:শেষ তারিখ: Latvian state scholarships for foreign s
- tudents (Latvia)
-URL:https://higherstudyinfo.com/scholarship/latvian-state-scholarships-for-
- foreign-students-latvia/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/l
- atvian-state-scholarships-for-foreign-students-latvia/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Latvian state scholarships for f
- oreign students
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Latvian state scholarsh
- ips for foreign students
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-national-scholarship-programme-of-the-slovak-republic-stays
- -in-2027-28-slovakia-20270430@higherstudyinfo.com
-DTSTAMP:20261122T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:শেষ তারিখ: National Scholarship Programme of the Sl
- ovak Republic – stays in 2027/28 (Slovakia)
-URL:https://higherstudyinfo.com/scholarship/national-scholarship-programme-
- of-the-slovak-republic-stays-in-2027-28-slovakia/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/n
- ational-scholarship-programme-of-the-slovak-republic-stays-in-2027-28-slov
- akia/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — National Scholarship Programme o
- f the Slovak Republic – stays in 2027/28
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — National Scholarship Pr
- ogramme of the Slovak Republic – stays in 2027/28
 END:VALARM
 END:VEVENT
 END:VCALENDAR
