@@ -169,6 +169,33 @@ DESCRIPTION:কাল শেষ তারিখ — KAIST Scholarship / KAI
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:scholarship-chinese-government-scholarship-type-b-tianjin-university-ch
+ ina-20270115@higherstudyinfo.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:শেষ তারিখ: Chinese Government Scholarship (Type B) 
+ – Tianjin University (China)
+URL:https://higherstudyinfo.com/scholarship/chinese-government-scholarship-
+ type-b-tianjin-university-china/
+DESCRIPTION:আবেদনের আগে অফিসিয়াল প
+ েজে শেষ তারিখ আর সময় অঞ্চল 
+ মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/c
+ hinese-government-scholarship-type-b-tianjin-university-china/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:৭ দিন বাকি — Chinese Government Scholarship (
+ Type B) – Tianjin University
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:কাল শেষ তারিখ — Chinese Government Scho
+ larship (Type B) – Tianjin University
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:scholarship-erasmus-mundus-master-euroculture-erasmus-mundus-20270115@h
  igherstudyinfo.com
 DTSTAMP:20261213T000000Z
@@ -274,6 +301,60 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:কাল শেষ তারিখ — University of Auckland 
  Doctoral Scholarship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scholarship-chinese-government-scholarship-type-b-shanghai-jiao-tong-un
+ iversity-china-20270215@higherstudyinfo.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:শেষ তারিখ: Chinese Government Scholarship (Type B) 
+ – Shanghai Jiao Tong University (China)
+URL:https://higherstudyinfo.com/scholarship/chinese-government-scholarship-
+ type-b-shanghai-jiao-tong-university-china/
+DESCRIPTION:আবেদনের আগে অফিসিয়াল প
+ েজে শেষ তারিখ আর সময় অঞ্চল 
+ মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/c
+ hinese-government-scholarship-type-b-shanghai-jiao-tong-university-china/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:৭ দিন বাকি — Chinese Government Scholarship (
+ Type B) – Shanghai Jiao Tong University
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:কাল শেষ তারিখ — Chinese Government Scho
+ larship (Type B) – Shanghai Jiao Tong University
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scholarship-chinese-government-scholarship-chinese-university-program-d
+ ut-china-20270215@higherstudyinfo.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:শেষ তারিখ: Chinese Government Scholarship – Chine
+ se University Program (DUT) (China)
+URL:https://higherstudyinfo.com/scholarship/chinese-government-scholarship-
+ chinese-university-program-dut-china/
+DESCRIPTION:আবেদনের আগে অফিসিয়াল প
+ েজে শেষ তারিখ আর সময় অঞ্চল 
+ মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/c
+ hinese-government-scholarship-chinese-university-program-dut-china/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:৭ দিন বাকি — Chinese Government Scholarship 
+ – Chinese University Program (DUT)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:কাল শেষ তারিখ — Chinese Government Scho
+ larship – Chinese University Program (DUT)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
