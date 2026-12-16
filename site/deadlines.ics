@@ -7,60 +7,6 @@ X-WR-CALNAME:স্কলারশিপের শেষ তারিখ
  — Higher Study Info
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:scholarship-chinese-government-scholarship-type-b-tsinghua-graduate-pro
- grams-china-20261215@higherstudyinfo.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:শেষ তারিখ: Chinese Government Scholarship (Type B) 
- – Tsinghua graduate programs (China)
-URL:https://higherstudyinfo.com/scholarship/chinese-government-scholarship-
- type-b-tsinghua-graduate-programs-china/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/c
- hinese-government-scholarship-type-b-tsinghua-graduate-programs-china/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — Chinese Government Scholarship (
- Type B) – Tsinghua graduate programs
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — Chinese Government Scho
- larship (Type B) – Tsinghua graduate programs
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scholarship-mbzuai-full-scholarship-msc-phd-in-ai-uae-20261215@higherst
- udyinfo.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:শেষ তারিখ: MBZUAI full scholarship (MSc / PhD in AI
- ) (United Arab Emirates)
-URL:https://higherstudyinfo.com/scholarship/mbzuai-full-scholarship-msc-phd
- -in-ai-uae/
-DESCRIPTION:আবেদনের আগে অফিসিয়াল প
- েজে শেষ তারিখ আর সময় অঞ্চল 
- মিলিয়ে নিন: https://higherstudyinfo.com/scholarship/m
- bzuai-full-scholarship-msc-phd-in-ai-uae/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:৭ দিন বাকি — MBZUAI full scholarship (MSc / P
- hD in AI)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:কাল শেষ তারিখ — MBZUAI full scholarship
-  (MSc / PhD in AI)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:scholarship-kaust-ms-phd-fellowship-saudi-arabia-20270103@higherstudyin
  fo.com
 DTSTAMP:20261213T000000Z
